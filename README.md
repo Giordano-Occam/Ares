@@ -1,4 +1,4 @@
 # Ares
 Repo Ares
 
-This Repo constains Pdfs from Project Signiphi
+This Repo constains pdfs from Project Signiphi
